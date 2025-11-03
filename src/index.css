@@ -1,0 +1,25 @@
+:root {
+	--primary-color: orange;
+	--highlight-color: rgb(255, 117, 24);
+	--highlight-bg-color: rgba(255, 117, 24, 0.5);
+}
+
+body,
+button.card-link {
+	color: var(--primary-color);
+}
+
+.card {
+	color: var(--primary-color);
+}
+
+h1,
+h2,
+.highlight {
+	color: var(--highlight-color);
+}
+
+.highlight-bg {
+	background-color: var(--highlight-bg-color);
+	color: black;
+}
